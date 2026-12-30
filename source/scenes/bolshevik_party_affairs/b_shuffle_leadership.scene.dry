@@ -201,28 +201,26 @@ tags: b_rb_advisor
 
 Zinoviev is no longer an advisor. The Moderate Bolsheviks are not pleased.
 
-@remove_skobelev
-title: Remove Skobelev
-view-if: skobelev_advisor = 1
-on-arrival: skobelev_advisor = 0; defensist_dissent += 5; b_n_advisors -= 1
+@remove_trotsky
+title: Remove Trotsky
+view-if: trotsky_advisor = 1
+on-arrival: trotsky_advisor = 0; defensist_dissent += 5; b_n_advisors -= 1
 tags: b_rb_advisor
 
-Skobelev is no longer an advisor. The Revolutionary Defensists are not pleased.
+Trotsky is no longer an advisor. The Bolshevik Centrists are not pleased.
 
-@remove_voitinsky
-title: Remove Voitinsky
-view-if: voitinsky_advisor = 1
-on-arrival: voitinsky_advisor = 0; defensist_dissent += 5; b_n_advisors -= 1
+@remove_shliapnikov
+title: Remove Shliapnikov
+view-if: shliapnikov_advisor = 1
+on-arrival: shliapnikov_advisor = 0; defensist_dissent += 5; b_n_advisors -= 1
 tags: b_rb_advisor
 
-Voitinsky is no longer an advisor. The Revolutionary Defensists are not pleased.
+Shliapnikov is no longer an advisor. The Revolutionary Defensists are not pleased.
 
-@remove_martov
-title: Remove Martov
-view-if: martov_advisor = 1
-choose-if: internationalist_strength < 50
-unavailable-subtitle: The Internationalist faction is too strong.
-on-arrival: martov_advisor = 0; internationalist_dissent += 10; b_n_advisors -= 1
+@remove_stasova
+title: Remove Stasova
+view-if: stasova_advisor = 1
+on-arrival: stasova_advisor = 0; internationalist_dissent += 10; b_n_advisors -= 1
 tags: b_rb_advisor
 
 Martov is no longer an advisor. The Internationalists are not pleased.
@@ -243,33 +241,29 @@ tags: b_rb_advisor
 
 Axelrod is no longer an advisor. The Internationalists are not pleased.
 
-@remove_plekhanov
-title: Remove Plekhanov
-view-if: plekhanov_advisor = 1
-choose-if: defensist_strength < 50
-unavailable-subtitle: The Defensist faction is too strong.
-on-arrival: plekhanov_advisor = 0; defensist_dissent += 10; b_n_advisors -= 1
+@remove_lenin
+title: Remove Lenin
+view-if: lenin_advisor = 1
+choose-if: leninist_strength < 50
+unavailable-subtitle: The Leninist faction is too strong.
+on-arrival: leninist_advisor = 0; leninsist_dissent += 25; b_n_advisors -= 1
 tags: b_rb_advisor
 
-Plekhanov is no longer an advisor. The Defensists are not pleased.
+Lenin is no longer an advisor. The Leninists are <span style="font-weight: bold;">EXTREMELY</span> upset.
 
-@remove_potresov
-title: Remove Potresov
-view-if: potresov_advisor = 1
-choose-if: defensist_strength < 50
-unavailable-subtitle: The Defensist faction is too strong.
-on-arrival: potresov_advisor = 0; defensist_dissent += 10; b_n_advisors -= 1
+@remove_stalin
+title: Remove Stalin
+view-if: stalin_advisor = 1
+on-arrival: stalin_advisor = 0; leninist_dissent += 10; b_n_advisors -= 1
 tags: b_rb_advisor
 
-Potresov is no longer an advisor. The Defensists are not pleased.
+Stalin is no longer an advisor. The Leninists are not pleased.
 
-@remove_zasulich
-title: Remove Zasulich
-view-if: zasulich_advisor = 1
-choose-if: defensist_strength < 50
-unavailable-subtitle: The Defensist faction is too strong.
-on-arrival: zasulich_advisor = 0; defensist_dissent += 10; b_n_advisors -= 1
+@remove_sverdlov
+title: Remove Sverdlov
+view-if: sverdlov_advisor = 1
+on-arrival: sverdlov_advisor = 0; leninist_dissent += 10; b_n_advisors -= 1
 tags: b_rb_advisor
 
-Zasulich is no longer an advisor. The Defensists are not pleased.
+Sverdlov is no longer an advisor. The Leninists are not pleased.
 
