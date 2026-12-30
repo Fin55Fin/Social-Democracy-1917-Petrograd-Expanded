@@ -4,12 +4,12 @@ view-if: b_media_timer <= 0
 on-arrival: b_media_timer += 4; week_actions += 1
 frequency: 100
 is-card: true
-card-image: img/newspapers.jpg
+card-image: img/pravda.jpg
 tags: b_party
 
 = Media and Propaganda
 
-What should be our strategy for our newspapers and party organs?
+What should be our strategy for our newspaper <span style="color: #8B0000;">**Pravda**</span> and party organs?
 
 # media strategies: support prov gov, support soviet policies, support Menshevik campaigning, support revolutionary defensism
 
@@ -52,7 +52,7 @@ unavailable-subtitle: [? if b_resources < 1: Not enough resources. ?][? if b_lea
 choose-if: b_resources >= 1 and b_leadership = 2
 on-arrival: b_resources -= 1; worker_unrest += 3; peasant_unrest += 3; war_weariness += 8; morale -= 0.04; discipline -= 0.04 
 
-Our newspapers print savage attacks on the entire established order.
+Our newspaper <span style="color: #8B0000;">**Pravda**</span> prints savage attacks on the entire established order.
 
 @support_id
 title: Support the ideology of internationalism - support immediate negotiations for a peace.
@@ -60,7 +60,7 @@ subtitle: -1 resource
 choose-if: b_resources >= 1
 on-arrival: internationalist_strength += 6*(1-b_dissent); internationalist_dissent -= 5*(1-b_dissent); social_patriot_dissent += 5; defensist_dissent += 4; soldiers_m += 3*(1-b_dissent); b_resources -= 1
 
-Our newspapers print editorials in support of internationalism, arguing that an immediate peace is necessary. This bolsters the Internationalist faction within the party while upsetting the defensists, and raises our standing with the soldiers.
+Our newspaper <span style="color: #8B0000;">**Pravda**</span> prints editorials in support of internationalism, arguing that an immediate peace is necessary. This bolsters the Internationalist faction within the party while upsetting the defensists, and raises our standing with the soldiers.
 
 @support_pat
 title: Support the war effort from a social-patriot standpoint.
@@ -68,4 +68,4 @@ subtitle: -1 resource
 choose-if: b_resources >= 1
 on-arrival: social_patriot_strength += 6*(1-b_dissent); social_patriot_dissent -= 5*(1-b_dissent); internationalist_dissent += 5; war_weariness -= 3*(1-b_dissent); b_resources -= 1
 
-Our newspapers print editorials in support of the war effort, without any of the revolutionary defensist conditions. This bolsters the Social Patriot faction.
+Our newspaper <span style="color: #8B0000;">**Pravda**</span> prints editorials in support of the war effort, without any of the revolutionary defensist conditions. This bolsters the Social Patriot faction.
