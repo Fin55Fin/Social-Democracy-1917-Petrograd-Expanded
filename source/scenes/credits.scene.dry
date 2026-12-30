@@ -419,4 +419,16 @@ Coded by Fin55 (Fin55Fin on github)
 - @mod_books: Books used to help create the mod.
 - @mod_articles: Articles used to help create the mod
 - @mod_images: Images used in the mod
+
+@mod_books
+
+- @credits: Back
+
+@mod_articles
+- @credits: Back
+
+@mod_images
+- @credits: Back
+
+
 - @credits: Back
