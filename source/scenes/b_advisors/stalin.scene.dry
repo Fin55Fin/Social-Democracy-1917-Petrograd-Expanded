@@ -11,6 +11,7 @@ Joseph Stalin is an editor of the newspaper <span style="color: #8B0000;">**Prav
 
 - @support_leninist
 - @publish_pravda
+- @soviet_campaigning
 - @root: Return to main
 
 @support_leninist
@@ -24,11 +25,18 @@ go-to: b_ideology.support_leninist if leninist_strength <= 40; b_ideology.adopt_
 
 @publish_pravda
 title: Publish a new Pravda Article
-subtitle: -1 resource
+subtitle: Publish a new article in <span style="color: #8B0000;">**Pravda**</span>, which is popular among the workers and soldiers. -1 resource
 choose-if: advisor_action_timer = 0 and b_resources >= 1
 unavailable-subtitle: [? if advisor_action_timer > 0 : [+ advisor_action_timer +] weeks before next advisor action. ?][? if b_resources < 1 : Not enough resources. ?]
 on-arrival: advisor_action_timer = 4; workers_b += 5*(1-b_dissent); soldiers_b += 5*(1-b_dissent); 
 
-Publish a new article in <span style="color: #8B0000;">**Pravda**</span>, which is popular among the workers and soldiers.
+The article helps raise our popularity among the Workers and Soldiers.
 
+@soviet_campaigning
+title: Soviet Campaigning 
+subtitle: Increase our vote share in the Petrograd Soviet. -1 resource
+choose-if: advisor_action_timer = 0 and b_resources >= 1 
+unavailable-subtitle: [? if advisor_action_timer > 0 : [+ advisor_action_timer +] weeks before next advisor action. ?][? if b_resources < 1: Not enough resources. ?]
+on-arrival: advisor_action_timer = 4 
+go-to: minority_party_soviet.s_campaign
 
