@@ -2,14 +2,33 @@ title: April Theses
 subtitle: Vladimir Lenin has a radical set of ideas.
 new-page: true
 view-if: year = 1917 and month = 4 and week = 2 and player_party = "b" and lenin_available
-on-arrival: leninist_strength += 20 if not b_is_player; leninist_strength += 10 if b_is_player; workers_b += 6 if not b_is_player; soldiers_b += 6 if not b_is_player; peasants_b += 3 if not b_is_player; b_prov_gov_policy = 4 if not b_is_player; b_war_policy = 3 if not b_is_player;
 tags: event
 max-visits: 1
 
 = April Theses
 
-Upon his return, Vladimir Lenin has brought a set of articles known as the April Theses. In them, he calls for the Bolsheviks to take an uncompromising stance towards the Provisional Government, and to not cooperate with the war effort in any way. He calls for the eventual overthrow of the Provisional Government and its replacement by one based in the Soviets.
+Upon his return, Vladimir Lenin has brought a set of articles known as the April Theses. In them, he calls for the <span style="color: #8B0000;">Bolsheviks</span> to take an uncompromising stance towards the Provisional Government, and to not cooperate with the war effort in any way. He calls for the eventual overthrow of the Provisional Government and its replacement by one based in the Soviets.
 
-[? if player_party = "b": These ideas raise our standing among the most radical segments of the workers and soldiers, and raise Lenin's position in the party.  ?]
+- @support
+- @reject
 
-[? if player_party != "b": These ideas raise the profile of the Bolsheviks among the most radical segments of the workers and soldiers. ?]
+@support
+title: We must adopt these theses as the new party line!
+subtitle: Lenin shall lead the <span style="color: #8B0000;">Bolshevik</span> party to a second revolution!
+on-arrival: leninist_strength += 15; moderate_strength -= 20; moderate_dissent += 10; workers_b += 5; soldiers_b += 5; peasants_b += 3; b_war_policy = 3; b_industrial_policy = 3; b_prov_gov_policy = 4; b_land_policy = 2; b_leadership = 2;
+
+The Leninists have shaken up the party's leadership, and now control all key positions.
+
+With this ideological program, we are calling for violent revolution against the Provisional Government. We should make preparations.
+
+@reject
+title: We must reject Lenin's radical idealism!
+subtitle: The Moderates shall continue at the helm of the <span style="color: #8B0000;">Bolshevik</span> party.
+on-arrival: leninist_strength -=15; moderate_strength += 15; leninist_dissent += 25; b_war_policy = 2; b_industrial_policy = 1; b_prov_gov_policy = 3; b_land_policy = 1; moderate_strength += 1; b_leadership = 1;
+
+Now, the moderates have control of the party's leadership and key positions within the party.
+
+The <span style="color: #8B0000;">Bolshevik</span> party shall advocate for an all-socialist provisional government.
+
+
+
