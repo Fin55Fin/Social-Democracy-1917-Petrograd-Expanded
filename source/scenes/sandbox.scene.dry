@@ -2061,7 +2061,7 @@ on-arrival: train_capacity = 70000;
 
 @edit_popularity
 
-- @edit_b_pop: Edit <span style="color: #700000;">*Bolshevik</span> Popularity
+- @edit_b_pop: Edit <span style="color: #8B0000;">*Bolshevik</span> Popularity
 - @edit_m_pop: Edit Menshevik Popularity
 - @edit_sr_pop: Edit Socialist-Revolutionary Popularity
 - @edit_k_pop: Edit Kadet Popularity
