@@ -25,6 +25,7 @@ max-cards: 5
 - #advisor
 - @sr_shuffle_leadership_pinned
 - @m_shuffle_leadership_pinned
+- @b_shuffle_leadership_pinned
 
 @main_easy
 set-bg: img/map_2.jpg
@@ -51,6 +52,7 @@ max-cards: 6
 - #advisor
 - @sr_shuffle_leadership_pinned
 - @m_shuffle_leadership_pinned
+- @b_shuffle_leadership_pinned
 
 
 @main_hard
