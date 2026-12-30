@@ -77,7 +77,7 @@ view-if: b_n_advisors < 4
 
 @add_kamenev
 title: Lev Kamenev
-subtitle: Bolshevik Central Committee Member
+subtitle: <span style="color: #8B0000;">Bolshevik</span> Central Committee Member
 view-if: kamenev_advisor = 0 and n_advisors < 4 and kamenev_available = 1
 on-arrival: kamenev_advisor = 1; b_n_advisors += 1; 
 tags: b_advisor, b_moderate
@@ -87,7 +87,7 @@ Kamenev has been added as an advisor.
 
 @add_zinoviev
 title: Grigory Zinoviev
-subtitle: Bolshevik Central Committee Member
+subtitle: <span style="color: #8B0000;">Bolshevik</span> Central Committee Member
 view-if: zinoviev_advisor = 0 and n_advisors < 4 and zinoviev_available = 1
 on-arrival: zinoviev_advisor = 1; b_n_advisors += 1; 
 tags: b_advisor, b_moderate
@@ -147,9 +147,9 @@ Alexander Martynov has been added as an advisor.
 
 @add_lenin
 title: Vladimir Lenin
-subtitle: Lenin is the founder of the Bolshevik party.
-view-if: plekhanov_advisor = 0 and n_advisors < 4 and lenin_available = 1
-on-arrival: plekhanov_advisor = 1; b_n_advisors += 1; 
+subtitle: Lenin is the founder of the <span style="color: #8B0000;">Bolshevik</span> party.
+view-if: lenin_advisor = 0 and n_advisors < 4 and lenin_available = 1
+on-arrival: lenin_advisor = 1; b_n_advisors += 1; 
 tags: b_advisor, b_leninist
 go-to: advisor_menu
 
@@ -215,7 +215,7 @@ view-if: shliapnikov_advisor = 1
 on-arrival: shliapnikov_advisor = 0; defensist_dissent += 5; b_n_advisors -= 1
 tags: b_rb_advisor
 
-Shliapnikov is no longer an advisor. The Revolutionary Defensists are not pleased.
+Shliapnikov is no longer an advisor. The Bolshevik Centrists are not pleased.
 
 @remove_stasova
 title: Remove Stasova
@@ -223,7 +223,7 @@ view-if: stasova_advisor = 1
 on-arrival: stasova_advisor = 0; internationalist_dissent += 10; b_n_advisors -= 1
 tags: b_rb_advisor
 
-Martov is no longer an advisor. The Internationalists are not pleased.
+Stasova is no longer an advisor. The Bolshevik centrists are not pleased.
 
 @remove_sukhanov
 title: Remove Sukhanov
