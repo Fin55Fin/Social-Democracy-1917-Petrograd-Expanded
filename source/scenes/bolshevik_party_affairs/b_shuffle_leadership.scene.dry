@@ -46,7 +46,7 @@ frequency: 1
 - @moderate: Add Moderate Bolshevik advisors.
 - @centrist: Add Centrist Bolshevik advisors.
 - @leninist: Add Leninist advisors.
-- @left_communist: Add Left-Communist advisors.
+# - @left_communist: Add Left-Communist advisors.
 - @rb_main: Remove advisors instead.
 - @remove_none: Stop changing advisors.
 
@@ -64,10 +64,10 @@ view-if: b_n_advisors < 4
 
 - #b_leninist
 
-@left_communist
-view-if: b_n_advisors < 4
+# @left_communist
+# view-if: b_n_advisors < 4
 
-- #b_left_communist
+# - #b_left_communist
 
 
 
@@ -96,14 +96,14 @@ go-to: advisor_menu
 Zinoviev has been added as an advisor.
 
 
-# internationalists
+# bolshevik centrists
 
-@add_martov
-title: Julius Martov
-subtitle: Martov is a long-time Menshevik leader who has led the Internationalists, and is known for his principled position in factional debates.
-view-if: martov_advisor = 0 and n_advisors < 4 and internationalist_split = 0 and martov_available = 1
+@add_trotsky
+title: Leon Trotsky
+subtitle: Trotsky is a former Menshevik and a leader of the Mezhraiontsy faction, who wish to recombine the RSDLP
+view-if: trotsky_advisor = 0 and n_advisors < 4  and trotsky_available = 1
 on-arrival: martov_advisor = 1; b_n_advisors += 1; 
-tags: b_advisor, b_internationalist
+tags: b_advisor, b_centrist
 go-to: advisor_menu
 
 Julius Martov has been added as an advisor.
