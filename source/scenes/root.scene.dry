@@ -413,29 +413,29 @@ Q.democrats_in_gov = 0;
 Q.in_socialist_coalition = 0;
 
 Q.prime_minister = "Lvov";
-Q.prime_minister_party = "Independent"
+Q.prime_minister_party = "<span style="color: #919191">Independent</span>"
 Q.agriculture_minister = "Shingarev";
-Q.agriculture_minister_party = "Kadet";
+Q.agriculture_minister_party = "<span style="color: #DCCA4A;">Kadet</span>";
 Q.justice_minister = "Kerensky";
-Q.justice_minister_party = "Trudovik";
+Q.justice_minister_party = "<span style="color: #fcc761;">Trudovik</span>";
 Q.interior_minister = "Lvov";
-Q.interior_minister_party = "Independent";
+Q.interior_minister_party = "<span style="color: #919191">Independent</span>";
 Q.finance_minister = "Tereshchenko";
-Q.finance_minister_party = "Independent";
+Q.finance_minister_party = "<span style="color: #919191">Independent</span>";
 Q.war_minister = "Guchkov";
-Q.war_minister_party = "Octobrist";
+Q.war_minister_party = "<span style="color: #0030ff;">Octobrist</span>";
 Q.foreign_minister = "Milyukov";
-Q.foreign_minister_party = "Kadet";
+Q.foreign_minister_party = "<span style="color: #DCCA4A;">Kadet</span>";
 Q.transport_minister = "Nekrasov";
-Q.transport_minister_party = "Kadet";
+Q.transport_minister_party = "<span style="color: #DCCA4A;">Kadet</span>";
 // minister of trade and industry
 Q.trade_minister = "Konovalov";
-Q.trade_minister_party = "Progressive";
+Q.trade_minister_party = "<span style="color: #0030ff;">Progressive</span>";
 // at the start, food and agriculture are the same, but there will be a separate food minister.
 Q.food_minister = "Shingarev";
-Q.food_minister_party = "Kadet";
+Q.food_minister_party = "<span style="color: #DCCA4A;">Kadet</span>";
 Q.education_minister = "Oldenburg";
-Q.education_minister_party = "Kadet";
+Q.education_minister_party = "<span style="color: #DCCA4A;">Kadet</span>";
 
 // government efficacy - affects efficacy of actions. 
 Q.prov_gov_efficacy = 0.7;
