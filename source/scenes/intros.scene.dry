@@ -35,7 +35,7 @@ The Tsar has been convinced that his abdication is the only way to save Russia f
 Now, the reign of the Tsar is over, and power is vested in the Provisional Government.
 
 @petrograd_soviet
-title: The Petrograd <span style="color: #ff0000;">Soviet</span>
+title: The Petrograd Soviet
 view-if: ps_seen < n_players
 go-to: intro_menu
 on-arrival: ps_seen += 1
@@ -44,7 +44,7 @@ on-arrival: ps_seen += 1
 
 The Petrograd <span style="color: #ff0000;">Soviet of Workers' and Soldiers' Deputies </span> is an elected council comprised of representatives of workers and soldiers throughout the city. Organized in the wake of the general strike and the breakdown of the established order, it harkens back to the Petrograd <span style="color: #ff0000;">Soviet</span> of 1905, which functioned as an alternative government in the city during the revolution.
 
-The leaders of the <span style="color: #ff0000;">Soviet</span>, mostly <span style="color: #E3000F;">Social Democrat</span> and <span style="color: #c700a2;">SR</span> intellectuals, have organized an Executive Committee, and elected the <span style="color: #E3000F;">Menshevik</span> Nikolai Chkheidze as the chairman. They see its goal as ending the general strike and advocating for the workers and soldiers, acting as a watchdog over the bourgeois Provisional Government. They command the workers and soldiers to go back to work, and to obey the Provisional Government insofar as it does not disobey the directives of the <span style="color: #ff0000;">Soviet</span>.
+The leaders of the <span style="color: #ff0000;">Soviet</span>, mostly <span style="color: #ff5500;">Social Democrat</span> and <span style="color: #c700a2;">SR</span> intellectuals, have organized an Executive Committee, and elected the <span style="color: #ff5500;">Menshevik</span> Nikolai Chkheidze as the chairman. They see its goal as ending the general strike and advocating for the workers and soldiers, acting as a watchdog over the bourgeois Provisional Government. They command the workers and soldiers to go back to work, and to obey the Provisional Government insofar as it does not disobey the directives of the <span style="color: #ff0000;">Soviet</span>.
 
 
 @order_number_1
@@ -178,7 +178,7 @@ More than the socialists, the <span style="color: #DCCA4A;">Kadets</span> suppor
 
 @war_m
 
-The <span style="color: #E3000F;">Mensheviks</span> are divided regarding the war effort.
+The <span style="color: #ff5500;">Mensheviks</span> are divided regarding the war effort.
 
 - @m_support_int: Support the <span style="color: #ff3c00;">Internationalists</span> in our party.
 - @m_support_d: Support the <span style="color: #fc7a82;">Defensists</span> in our party.
