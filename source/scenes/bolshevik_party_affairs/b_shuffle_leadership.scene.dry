@@ -106,32 +106,28 @@ on-arrival: martov_advisor = 1; b_n_advisors += 1;
 tags: b_advisor, b_centrist
 go-to: advisor_menu
 
-Julius Martov has been added as an advisor.
+Trotsky has been added as an advisor.
 
-# sukhanov
-
-@add_sukhanov
-title: Nikolai Sukhanov
-subtitle: Sukhanov worked as a bureaucrat in the Tsarist government.
-view-if: sukhanov_advisor = 0 and n_advisors < 4 and internationalist_split = 0 and sukhanov_available = 1
-on-arrival: sukhanov_advisor = 1; b_n_advisors += 1; 
-tags: b_advisor, b_internationalist
+@add_shliapnikov
+title: Alexander Shliapnikov
+subtitle: Shliapnikov 
+view-if: shliapnikov_advisor = 0 and n_advisors < 4 and shliapnikov_available = 1
+on-arrival: shliapnikov_advisor = 1; b_n_advisors += 1; 
+tags: b_advisor, b_centrist
 go-to: advisor_menu
 
-Nikolai Sukhanov has been added as an advisor.
+Shliapnikov has been added as an advisor.
 
 
-# axelrod
-
-@add_axelrod
-title: Pavel Axelrod
-subtitle: One of the earliest Russian Marxists, he was a companion of Martov in exile.
-view-if: axelrod_advisor = 0 and n_advisors < 4 and internationalist_split = 0 and axelrod_available = 1
+@add_stasova
+title: Elena Stasova
+subtitle: 
+view-if: stasova_advisor = 0 and n_advisors < 4 and stasova_available = 1
 on-arrival: axelrod_advisor = 1; b_n_advisors += 1; 
-tags: b_advisor, b_internationalist
+tags: b_advisor, b_centrist
 go-to: advisor_menu
 
-Pavel Axelrod has been added as an advisor.
+Stasova has been added as an advisor.
 
 
 # martynov - temporarily disable for now
@@ -193,17 +189,17 @@ unavailable-subtitle: The Moderate faction is too strong.
 on-arrival: kamenev_advisor = 0; kamenev_dissent += 10; b_n_advisors -= 1
 tags: b_rb_advisor
 
-Tsereteli is no longer an advisor. The Revolutionary Defensists are not pleased.
+Kamenev is no longer an advisor. The Moderate Bolsheviks are not pleased.
 
-@remove_chkheidze
-title: Remove Chkheidze
-view-if: chkheidze_advisor = 1
+@remove_zinoviev
+title: Remove Zinoviev
+view-if: zinoviev_advisor = 1
 choose-if: defensist_strength < 50
-unavailable-subtitle: The Defensist faction is too strong.
-on-arrival: chkheidze_advisor = 0; defensist_dissent += 10; b_n_advisors -= 1
+unavailable-subtitle: The Moderate faction is too strong.
+on-arrival: zinoviev_advisor = 0; moderate_dissent += 10; b_n_advisors -= 1
 tags: b_rb_advisor
 
-Chkheidze is no longer an advisor. The Revolutionary Defensists are not pleased.
+Zinoviev is no longer an advisor. The Moderate Bolsheviks are not pleased.
 
 @remove_skobelev
 title: Remove Skobelev
@@ -276,3 +272,4 @@ on-arrival: zasulich_advisor = 0; defensist_dissent += 10; b_n_advisors -= 1
 tags: b_rb_advisor
 
 Zasulich is no longer an advisor. The Defensists are not pleased.
+
