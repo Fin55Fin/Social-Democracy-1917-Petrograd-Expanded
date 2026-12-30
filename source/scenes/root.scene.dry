@@ -16,6 +16,7 @@ go-to: start_menu_2
 - @start: Start game
 - @election_simulation: Election simulation
 - @credits: Credits
+- @changelog: Mod Changelog
 - @game_over.achievements
 
 
